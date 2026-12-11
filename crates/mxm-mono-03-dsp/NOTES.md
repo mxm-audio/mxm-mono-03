@@ -2,9 +2,6 @@
 
 The detail behind this folder's AGENTS.md: history, measurements, rationale and worked examples. AGENTS.md is the contract; this file is the reference it links to.
 
-*Since the split (2026-10-06):* the `plans/` cited below are the design history, in the private
-archive.
-
 ## The accent circuit is the instrument, and it has memory
 
 `research:filters/machines/tb303-diode-ladder.md` §4 measures the diode ladder and concludes **the

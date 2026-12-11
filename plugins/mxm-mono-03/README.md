@@ -67,7 +67,7 @@ not re-attack. The voice reads them separately, which is why the switch on its o
 a new note rather than silence.
 
 Authoring one in MXM Player is not possible yet; the player plays them correctly but cannot write
-them down. See `plans/plan-slide-steps.md` (`plans/plan-slide-steps.md` in the private archive).
+them down.
 
 ## Presets
 

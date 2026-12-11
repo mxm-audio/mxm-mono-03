@@ -356,8 +356,8 @@ pub fn paint(ui: &mut Ui, tokens: &Tokens, leaf: &Leaf, rect: Rect, live: &mut L
     }
 }
 
-/// Draws one section's body: its tree, shown in `ui`. The layout lab (`apps/mxm-layout-lab`, in the
-/// private archive since the split) draws these real cards through this.
+/// Draws one section's body: its tree, shown in `ui`. The layout lab draws these real cards
+/// through this.
 ///
 /// `spare` is not spent: a card is as tall as its tree says, and a row of cards is levelled by the
 /// paging renderer, which stretches the shorter card's frame. It stays in the signature so the lab's

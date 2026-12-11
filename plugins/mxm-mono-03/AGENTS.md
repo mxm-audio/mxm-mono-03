@@ -142,12 +142,12 @@ The brief is [`docs/briefs/mxm-mono-03.md`](../../docs/briefs/mxm-mono-03.md); t
   `every_dynamic_page_fits_and_every_card_is_reachable`,
   `every_card_passes_the_tree_checks_in_every_state`.
 - **No caption on any card** (the owner, 2026-09-27; design system §7.6).
-- `sections::draw` keeps its signature for `apps/mxm-layout-lab` (in the private archive).
+- `sections::draw` keeps its signature for the layout lab.
 - **Volume is in the app bar, not the Voice card** (owner, 2026-09-18), under `VOLUME_CARD`;
   `the_volume_is_drawn_in_the_app_bar_and_on_no_card`.
 - `src/telemetry.rs` is the **only** DSP → editor channel: `Arc`-shared, atomics only, written once
   per block. The editor sets this crate's MSRV at **1.95**; the DSP crate stays at 1.87.
-- `editor`, `params`, `routes` and `telemetry` are **permanently `pub`** for the layout lab (private archive); nothing
+- `editor`, `params`, `routes` and `telemetry` are **permanently `pub`** for the layout lab; nothing
   else changes for it
   ([NOTES.md § Public modules](NOTES.md#editor-params-routes-and-telemetry-are-public)).
 

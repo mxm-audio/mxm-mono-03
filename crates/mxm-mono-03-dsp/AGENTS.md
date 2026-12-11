@@ -8,9 +8,7 @@ The complete mxm-mono-03 voice as plain Rust: oscillator, diode-ladder filter, t
 attack-decay envelopes, the accent circuit, and the monophonic voice that wires them together.
 Framework-free, so the whole signal path is testable with `cargo test` and no host involved.
 
-**The instrument is an acid bass voice**, with architecture inspired by the Roland TB-303. The
-completed implementation record remains in
-`plans/plan-mxm-mono-03.md` (`plans/plan-mxm-mono-03.md` in the private archive).
+**The instrument is an acid bass voice**, with architecture inspired by the Roland TB-303.
 
 The rationale, measurements and history behind the rules below are in [NOTES.md](NOTES.md).
 

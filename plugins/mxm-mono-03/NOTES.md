@@ -2,9 +2,6 @@
 
 The detail behind this folder's AGENTS.md: history, measurements, rationale and worked examples. AGENTS.md is the contract; this file is the reference it links to.
 
-*Since the split (2026-10-06):* the `plans/` cited below are the design history, in the private
-archive.
-
 ## The routing baseline
 
 **`BASELINE-M0.md` is the routing conversion's reference**, captured before any of it
@@ -279,7 +276,7 @@ layout's: the body's `SPACE_3` rhythm, with the `add_space` it put on top as pad
   sweep's hover text says consecutive accents build on each other, and Decay's tooltip that it is
   the only envelope and always moves the filter a little. The filter model's cells are the
   parameter's own option text, and every control draws through the shared named controls.
-- `sections::draw` stays for `apps/mxm-layout-lab` (in the private archive since the split), with its signature: it builds the section's tree
+- `sections::draw` stays for the layout lab, with its signature: it builds the section's tree
   and shows it. Its `spare` is unused: a row of cards is levelled by the paging renderer.
 - `every_card_passes_the_tree_checks_in_every_state` runs `mxm_plugin_test::tree_checks` over every
   card at Init, with every route revealed at full negative depth, and with a run of accents climbing
@@ -311,9 +308,8 @@ Factory presets never set `accentnote` or `slide`: those are the sequencer's per
 ## `editor`, `params`, `routes` and `telemetry` are public
 
 They are `pub`, with the `Section` enum, its `SECTIONS`, `title()` and the card grouping the flow
-reads, so `apps/mxm-layout-lab` (`apps/mxm-layout-lab/AGENTS.md` in the private archive)
-can draw **these real cards** on its bench instead of copying the section code, which would then
-drift.
+reads, so the layout lab can draw **these real cards** on its bench instead of copying the section
+code, which would then drift.
 
 It began as a branch-only change for that lab and **is now permanent**, because the reflowing layout
 the lab was built to judge shipped on 2026-09-04: the same section data that feeds
